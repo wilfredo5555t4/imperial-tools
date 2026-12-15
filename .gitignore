@@ -1,0 +1,14 @@
+node_modules/
+.venv/
+venv/
+__pycache__/
+dist/
+build/
+.next/
+.env
+.env.*
+!.env.example
+*.sqlite
+*.db
+*.apk
+*.log
